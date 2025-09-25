@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simple To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      <h1 class="title">My To-Do List</h1>
+      <button class="addIconButton" id="OpenFormBtn">+</button>
+    </div>
+    <div class="searchContainer">
+      <input class="search" id="SearchTask" placeholder="Search">
+      <img class='searchIcon' src="/image/search-interface-symbol.png" alt="searchicon">
+    </div>
+    <ul id="TaskList" class="taskList">
+      
+    </ul>
+  </div>
+
+  <div class="formPopup" id="FormPopup">
+    <h2 id="FormTitle">Add New Task</h2>
+    <div class="formGroup">
+      <label for="taskid">Task ID</label>
+      <input type="text" id="TaskId"  disabled/>
+    </div>
+    <div class="formGroup">
+      <label for="task-name">Name</label>
+      <input type="text" id="TaskName" required/>
+    </div>
+    <div class="formGroup">
+      <label for="taskdesc">Description</label>
+      <textarea id="TaskDesc" class="taskDesc" required></textarea>
+    </div>
+    <div class="formGroup">
+      <label for="taskpriority">Priority</label>
+      <select id="TaskPriority" required>
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+      </select>
+    </div>
+    <div class="formActions">
+      <button id="SubmitTaskBtn" class="addTaskButton">Add Task</button>
+      <button id="EditTaskBtn" class='editTaskButton'>Edit</button>
+      <button id="DeleteTaskBtn" class="deleteTaskButton">Delete</button>
+      <button id="CancelBtn" class="cancelButton">Cancel</button>
+    </div>
+
+    <div id="ErrorDisplay" class="errorMessage"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

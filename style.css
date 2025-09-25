@@ -1,0 +1,178 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.container {
+  flex: 1;
+  max-width: 600px;
+  margin-left: 200px;
+  margin-top: 200px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+}
+
+.search{
+ width: 300px;
+ height: 30px;
+ border: solid 1px rgba(0, 0, 0, 0.2);
+ border-radius: 8px;
+}
+
+.searchIcon{
+  height: 20px;
+  width: 20px;
+  padding: 10px;
+  margin-top: -5px;
+  margin-left: -20px;
+}
+
+.searchContainer{
+  display: flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+.addIconButton{
+  font-size: 24px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.formPopup {
+  width: 350px;
+  background: #fff;
+  border-left: 1px solid #ccc;
+  padding: 20px;
+  display:flex;
+  flex-direction: column;
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+
+.formGroup {
+  margin-bottom: 15px;
+}
+
+.formGroup label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.formGroup input,.formGroup textarea,.formGroup select {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.taskDesc {
+  resize: none;
+  min-height: 60px;
+}
+
+.formActions {
+  margin-top: auto;
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.addTaskButton{
+  padding: 8px 12px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #28a745;
+}
+.editTaskButton{
+  padding: 8px 12px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  background-color: skyblue;
+  cursor: pointer;
+  display:none;
+}
+
+.deleteTaskButton{
+  padding: 8px 12px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  background-color: tomato;
+  cursor: pointer;
+  display:none;
+}
+
+.cancelButton{
+  padding: 8px 12px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: tomato;
+}
+
+.errorMessage{
+  color: red;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.taskList {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.taskItem {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.taskName {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.editTaskButton,
+.deleteTaskButton {
+  display: none; 
+}
+
+.editTaskButton:visible,
+.deleteTaskButton:visible {
+  display: inline-block;
+}
