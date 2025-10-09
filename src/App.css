@@ -1,0 +1,161 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.viewAll {
+    text-align: center;
+    width: 550px;
+    margin: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.mainHeading {
+    font-size: 32px;
+    margin-bottom: 20px;
+    margin-left: 200px;
+    color: #333;
+}
+
+.addTaskContainer {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.addInput {
+    padding: 10px;
+    width: 70%;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.addInputBtn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+.divList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.listElement {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    margin: 5px 0;
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+button{
+    margin-bottom: 10px;
+}
+
+.editButtons{
+    margin-left: 100px;
+}
+
+.deleteButtons{
+    background-color:#f44336 ;
+}
+
+.formPopup {
+    display:flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    
+}
+
+.formButtons{
+    display: flex;
+    margin-left: px;
+}
+
+.formPopup form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 450px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.formInputs {
+    margin-bottom: 15px;
+}
+
+.formLabel {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+input[type="text"], select {
+    width: 80%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.addTask{
+    margin-left: 270px;
+}
+
+button.cancelAdding {
+    background-color: #f44336;
+    margin-left: 20px;
+    width: auto;
+    
+}
+
+
+#options{
+    width: 478px;
+    margin-left: -15px;
+}
+
+.editButtons{
+    margin-right: 10px;
+}
+
+.taskPriority{
+  margin-left: 20px;
+}
